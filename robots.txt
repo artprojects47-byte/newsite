@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+
+# Sitemaps
+Sitemap: https://penuellchocolate.com/sitemap.xml
+
+# Crawl delay
+Crawl-delay: 1
+
+# Allow search engines to crawl CSS and JS
+Allow: /*.css$
+Allow: /*.js$
+Allow: /img/
